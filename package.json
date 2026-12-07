@@ -1,0 +1,18 @@
+{
+  "name": "dead-z",
+  "version": "0.1.0",
+  "description": "Dead Z - Anime-style 2D Survival MMO prototype (browser)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.80.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "vite": "^5.2.11"
+  }
+}
